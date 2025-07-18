@@ -1,0 +1,11 @@
+* Physical Attributes
+- Mass: 1.2 Solar Masses
+- Stellar Classification: G6V
+- Age: 5 billion years
+
+* Orbital Attributes
+- Distance from Galactic Center: 5000 LY
+(TBD)
+
+* Stellar Attributes
+(TBD)
