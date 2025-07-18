@@ -1,7 +1,20 @@
 The Hylinx are a diverse group of plants and fungi from [[Sawi]], a hot, steamy, and stormy world, that have colonized all of the star systems available to them - about 100, nearer to the Core and thus containing higher mass stars than human space. Among the species they include are: the "Progenitor" species, the Violetstalk (stems in the shallow sea fully covered with tiny but sharp thorns with fleshy mouths at the top) who think the most like humans; the Sporadic, a species of fungi that hijacks the brains of animals to do its bidding; and the Eyed vines that are capable of seeing and feed visual information to their allied species. They are roughly equivalent to humans in technology, with the same level of engineering capability, combat capability and social progress.
 
-The Hylinx have four governing factions:
-- [[Verota]]: a coalition of planets who worship Vero and seek to embody Their Five Virtues.
-- [[HyFed]]: the original federation of planets that the Hylinx formed after they first set up colonies on other planets.
-- [[Consortium]]: a group of megacorporations
-- [[Klava]]: a coalition of planets who believe in self-improvement through augmentation and radical body modification
+* Common Functions
+** Shared Memory
+While other species also keep information in communal banks of information, most do not have a “shared memory” like the Hylinx do. Shared memories contain not just facts, but feelings and "metaknowledge" - wisdom and chains of reasoning. While other species consult encyclopedias mostly when they don’t have the knowledge at hand, Hylinx societies consult their shared memories first when making most if not all decisions. Animals can’t waste energy and resources creating “memory banks” as they are always on the run and can’t carry them around, but plants mostly stay still, benefit from learning from their ancestors, and thus can afford it.
+
+** Chemical Languages
+Chemical Languages are important enough to have their own page: [[Chemical Languages]].
+
+The Hylinx communicate primarily by sending polymer chains (representing messages, with each part of the chain carrying a “letter”, which compose words) through mycorrhizal networks. Additionally, some “letters” convey meaning on their own; the molecule that Sawi plants use for “love” can be used in these kinds of polymer chains, and often are.
+
+While Hylinx have advanced languages, there are also "scents" that they all understand, and which serve as their “universal language” of sorts and their equivalent of "body language".
+
+** Commander Life Perspective
+Since the Hylinx don’t actively move around or hunt like animals do - though carnivorous species may work to lure in prey or get food - they are more focused on modifying their environment to their advantage: using helper animals for foraging, sheltering those “helpers”, attacking rivals, forging deals, controlling the flow of water, tilling the soil, and so on.
+
+* Society
+Most Hylinx live in greenhouses that they themselves have built to optimize their growth. While some live on planets, most of them live in space stations, and prefer them as they can control the environmental conditions there.
+
+While Hylinx are rooted in their soil, they can also put their soil in artificial exoskeletions, and most do. The most common kind of artificial exoskeleton is a spherical tank containing a watery solution and some soil separated from the water by a hard membrane, with 8 mechanical legs on the bottom of tank, and 4 mechanical arms. Around 30% of the Hylinx population uses these, though they find them somewhat disorientating, as they - being sessile organisms - are not accustomed to moving themselves around.
